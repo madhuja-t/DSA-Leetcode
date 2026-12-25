@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0258-add-digits) |
+| [0672-bulb-switcher-ii](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Number Theory
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0257-binary-tree-paths) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0872-leaf-similar-trees](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0872-leaf-similar-trees) |
 | [0965-univalued-binary-tree](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0965-univalued-binary-tree) |
 | [2096-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2096-step-by-step-directions-from-a-binary-tree-node-to-another) |
@@ -260,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0965-univalued-binary-tree](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
