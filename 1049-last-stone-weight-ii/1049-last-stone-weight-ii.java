@@ -25,12 +25,18 @@ class Solution {
                 }
             }
         }
-        int min = Integer.MAX_VALUE;
+       /* int min = Integer.MAX_VALUE;
         for(int j=0;j<=t/2;j++){
             if(dp[n][j] ==1){
                 min = Math.min(min, Math.abs(t-2*j));
             }
         }
-        return min;
+        return min;*/
+        for(int j= target;j>=0;j--){
+            if(dp[n][j] ==1){
+                return Math.abs(t-2*j);
+            }
+        }
+        return 0;
     }
 }
