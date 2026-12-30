@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1598-crawler-log-folder](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1598-crawler-log-folder) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2974-minimum-number-game](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2974-minimum-number-game) |
 | [3842-toggle-light-bulbs](https://github.com/madhuja-t/DSA-Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1598-crawler-log-folder) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2096-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2096-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [3894-traffic-signal-color](https://github.com/madhuja-t/DSA-Leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/madhuja-t/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/madhuja-t/DSA-Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
@@ -319,4 +322,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1049-last-stone-weight-ii](https://github.com/madhuja-t/DSA-Leetcode/tree/master/1049-last-stone-weight-ii) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhuja-t/DSA-Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
